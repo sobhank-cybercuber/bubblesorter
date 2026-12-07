@@ -1,0 +1,1 @@
+Just something I made during my Python lesson a few months back. Just run it and it will just sort the numbers for you on the terminal. I haven't made it so the user can type it it just generates numbers and instantly solves them. I will try and work on it so that the user can insert numbers in my free time but I doubt ill do that lol
